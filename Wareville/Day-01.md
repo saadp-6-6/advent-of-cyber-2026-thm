@@ -52,9 +52,7 @@ Members: Administrator, betti_user, McSkidy_Admin, vihari.
 | Observation | Technique |
 |---|---|
 | betti_user created by the Administrator account | T1136.001 Create Account: Local Account |
-| Built-in Administrator used to do it | T1078.001 Valid Accounts: Default Accounts |
-| betti_user logon type 10 at 03:12 | T1021.001 Remote Services: Remote Desktop Protocol |
-| betti_user in Administrators | T1078.003 Valid Accounts: Local Accounts |
+| betti_user logon type 10 at 03:12 | T1021.001 Remote Services: Remote Desktop Protocol (assumption) | 
 
 ## Verdict
 
